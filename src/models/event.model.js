@@ -1,3 +1,5 @@
+// Create event records and expose a safe summary without participant identifiers.
+
 import { randomUUID } from 'node:crypto';
 import { eventTimestamp } from '../utils/eventTime.js';
 export function createEvent(input, organizerId, now) {

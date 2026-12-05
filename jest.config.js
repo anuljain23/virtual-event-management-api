@@ -1,3 +1,5 @@
+// Run ES module tests directly in Node and collect coverage from application code.
+
 export default {
   testEnvironment: 'node',
   testMatch: ['<rootDir>/tests/**/*.test.js'],
